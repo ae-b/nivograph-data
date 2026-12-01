@@ -1,12 +1,12 @@
 """アメダス(白馬)と Open-Meteo(白馬・八方尾根付近)を取得して data/ に保存する。標準ライブラリのみ。"""
-import json, pathlib, urllib.request
+import json, pathlib, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 
 JST = timezone(timedelta(hours=9))
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "data"
 STATION = "48141"  # 白馬 703m
 POINT = {"name": "白馬 八方尾根付近", "lat": 36.70, "lon": 137.80, "elev": 1800}
-KEEP_DAYS = 14
+SEASON_START = "2026-11-15"  # latest.json に含める今季の開始日
 ELEMS = ["temp", "precipitation1h", "snow", "snow1h", "wind", "gust", "sun1h"]
 
 def get(url):
@@ -14,11 +14,11 @@ def get(url):
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
-def amedas():
+def amedas(blocks=9):
     latest = datetime.fromisoformat(open_text("https://www.jma.go.jp/bosai/amedas/data/latest_time.txt"))
     out = {}
     t = latest.replace(hour=latest.hour // 3 * 3, minute=0, second=0)
-    for i in range(9):  # 直近27時間ぶんの3時間ブロック
+    for i in range(blocks):  # 3時間ブロック（既定9=直近27時間）
         b = t - timedelta(hours=3 * i)
         try:
             d = get(f"https://www.jma.go.jp/bosai/amedas/data/point/{STATION}/{b:%Y%m%d}_{b:%H}.json")
@@ -49,7 +49,8 @@ def main():
     hist_path = ROOT / "amedas" / STATION / "hourly.json"
     hist_path.parent.mkdir(parents=True, exist_ok=True)
     hist = json.loads(hist_path.read_text()) if hist_path.exists() else {}
-    hist.update(amedas())
+    blocks = int(sys.argv[1]) * 8 if len(sys.argv) > 1 else 9  # 引数=日数（bosaiは約10日分のみ保持）
+    hist.update(amedas(blocks))
     hist = dict(sorted(hist.items()))
     hist_path.write_text(json.dumps(hist, ensure_ascii=False, indent=0))
 
@@ -58,7 +59,7 @@ def main():
     om_dir.mkdir(parents=True, exist_ok=True)
     (om_dir / f"{now:%Y-%m-%d}.json").write_text(json.dumps(om, ensure_ascii=False))
 
-    cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
+    cutoff = SEASON_START
     latest = {
         "generated": now.isoformat(timespec="minutes"),
         "amedas": {"station": STATION, "name": "白馬", "alt": 703,
