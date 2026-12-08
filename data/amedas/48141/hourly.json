@@ -4768,5 +4768,239 @@
 "wind": 1.2,
 "gust": 4.6,
 "sun1h": 0.0
+},
+"2026-12-07T15:00:00+09:00": {
+"temp": 11.2,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 0.6,
+"gust": 4.6,
+"sun1h": 0.2
+},
+"2026-12-07T16:00:00+09:00": {
+"temp": 11.0,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 0.8,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T17:00:00+09:00": {
+"temp": 9.8,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.2,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T18:00:00+09:00": {
+"temp": 9.9,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.5,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T19:00:00+09:00": {
+"temp": 9.2,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.0,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T20:00:00+09:00": {
+"temp": 8.8,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 0.7,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T21:00:00+09:00": {
+"temp": 8.8,
+"precipitation1h": 0.5,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.1,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T22:00:00+09:00": {
+"temp": 8.9,
+"precipitation1h": 0.5,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.2,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-07T23:00:00+09:00": {
+"temp": 9.0,
+"precipitation1h": 1.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.2,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-08T00:00:00+09:00": {
+"temp": 8.7,
+"precipitation1h": 3.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.1,
+"gust": 4.6,
+"sun1h": 0.0
+},
+"2026-12-08T01:00:00+09:00": {
+"temp": 8.8,
+"precipitation1h": 2.5,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.4,
+"gust": 3.0,
+"sun1h": 0.0
+},
+"2026-12-08T02:00:00+09:00": {
+"temp": 8.8,
+"precipitation1h": 5.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.1,
+"gust": 3.0,
+"sun1h": 0.0
+},
+"2026-12-08T03:00:00+09:00": {
+"temp": 8.7,
+"precipitation1h": 5.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 0.8,
+"gust": 3.0,
+"sun1h": 0.0
+},
+"2026-12-08T04:00:00+09:00": {
+"temp": 8.7,
+"precipitation1h": 2.5,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.2,
+"gust": 3.0,
+"sun1h": 0.0
+},
+"2026-12-08T05:00:00+09:00": {
+"temp": 9.2,
+"precipitation1h": 2.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.0,
+"gust": 3.2,
+"sun1h": 0.0
+},
+"2026-12-08T06:00:00+09:00": {
+"temp": 9.1,
+"precipitation1h": 1.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.0,
+"gust": 3.2,
+"sun1h": 0.0
+},
+"2026-12-08T07:00:00+09:00": {
+"temp": 11.3,
+"precipitation1h": 2.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 2.4,
+"gust": 7.4,
+"sun1h": 0.0
+},
+"2026-12-08T08:00:00+09:00": {
+"temp": 11.1,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 3.3,
+"gust": 9.4,
+"sun1h": 0.1
+},
+"2026-12-08T09:00:00+09:00": {
+"temp": 11.3,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 3.0,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T10:00:00+09:00": {
+"temp": 11.2,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 2.7,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T11:00:00+09:00": {
+"temp": 10.4,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 3.9,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T12:00:00+09:00": {
+"temp": 9.9,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 3.4,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T13:00:00+09:00": {
+"temp": 9.5,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 2.8,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T14:00:00+09:00": {
+"temp": 9.1,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 2.8,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T15:00:00+09:00": {
+"temp": 9.0,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 2.0,
+"gust": 11.9,
+"sun1h": 0.0
+},
+"2026-12-08T16:00:00+09:00": {
+"temp": 8.2,
+"precipitation1h": 0.0,
+"snow": 0,
+"snow1h": 0,
+"wind": 1.7,
+"gust": 11.9,
+"sun1h": 0.0
 }
 }
